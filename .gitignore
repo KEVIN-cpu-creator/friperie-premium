@@ -1,0 +1,27 @@
+# Variables secrètes
+.env
+.env.*
+
+# Environnement virtuel
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Bases de données locales
+*.sqlite3
+*.db
+
+# Fichiers médias
+media/
+
+# Fichiers système et éditeurs
+.DS_Store
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.log
